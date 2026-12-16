@@ -1,0 +1,165 @@
+{
+  "schema": 2,
+  "methods": {
+    "Muegge": "nine-criterion RDKit property adaptation",
+    "Egan": "rectangular RDKit property adaptation",
+    "acyclic": "retain without cap",
+    "tautomers": "no canonicalization",
+    "missing": "calculation failure excludes; no score for unevaluated rule",
+    "rank": "one point per passing rank-mode rule",
+    "fragments": "ChEMBL fragment parent plus explicit alkali counterions and charge-balanced inorganic fallback v1 and explicit salt balance guard v1",
+    "isotopes": "retain isotope labels",
+    "scaffold_isotopes": "ignore on scaffold copy",
+    "stereo_check": "parent graph correspondence with chirality; warn on unresolved correspondence"
+  },
+  "versions": {
+    "engine": "0.1.3",
+    "rdkit": "2025.9.6",
+    "chembl-structure-pipeline": "1.2.4"
+  },
+  "order": [
+    "validation",
+    "standardization",
+    "duplicates",
+    "descriptors",
+    "Lipinski",
+    "Veber",
+    "alerts",
+    "Ghose",
+    "Egan",
+    "Muegge",
+    "ranking",
+    "scaffolds",
+    "selection",
+    "export"
+  ],
+  "standardize": true,
+  "remove_fragments": true,
+  "identity": "isomeric",
+  "stereo": "preserve supplied; flag unspecified",
+  "ties": "score descending, canonical identity, source ID, sorted source JSON, row",
+  "seed": null,
+  "descriptor_limits": {},
+  "rules": {
+    "Lipinski": {
+      "mode": "exclude",
+      "violations": 0,
+      "limits": {
+        "MW": [
+          null,
+          500
+        ],
+        "LogP": [
+          null,
+          5
+        ],
+        "HBA": [
+          null,
+          10
+        ],
+        "HBD": [
+          null,
+          5
+        ]
+      }
+    },
+    "Veber": {
+      "mode": "exclude",
+      "violations": 0,
+      "limits": {
+        "TPSA": [
+          null,
+          140
+        ],
+        "RotB": [
+          null,
+          10
+        ]
+      }
+    },
+    "Ghose": {
+      "mode": "rank",
+      "violations": 0,
+      "limits": {
+        "MW": [
+          160,
+          480
+        ],
+        "LogP": [
+          -0.4,
+          5.6
+        ],
+        "MR": [
+          40,
+          130
+        ],
+        "total_atoms": [
+          20,
+          70
+        ]
+      }
+    },
+    "Egan": {
+      "mode": "rank",
+      "violations": 0,
+      "limits": {
+        "LogP": [
+          null,
+          5.88
+        ],
+        "TPSA": [
+          null,
+          131.6
+        ]
+      }
+    },
+    "Muegge": {
+      "mode": "rank",
+      "violations": 0,
+      "limits": {
+        "MW": [
+          200,
+          600
+        ],
+        "LogP": [
+          -2,
+          5
+        ],
+        "TPSA": [
+          null,
+          150
+        ],
+        "rings": [
+          null,
+          7
+        ],
+        "carbons": [
+          5,
+          null
+        ],
+        "heteroatoms": [
+          2,
+          null
+        ],
+        "RotB": [
+          null,
+          15
+        ],
+        "HBA": [
+          null,
+          10
+        ],
+        "HBD": [
+          null,
+          5
+        ]
+      }
+    }
+  },
+  "alerts": {
+    "PAINS": "annotate",
+    "BRENK": "annotate"
+  },
+  "scaffold": "typed",
+  "cap": 3
+}

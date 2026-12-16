@@ -1,0 +1,9 @@
+﻿outcome,value,unit,q1,q3,numerator,denominator
+Original library size,738793,count,,,,
+Unique standardized compounds,733557,count,,,,
+Eligible compounds before scaffold selection,355536,count,,,,
+Final retained compounds,137466,count,,,,
+Overall library reduction,81.39316425575228,%,,,,
+Eligible scaffold retention,100,%,,,68049,68049
+PAINS-positive compounds,6.766965933126321947707123892,%,,,24059,355536
+BRENK-positive compounds,54.97080464425543404887268800,%,,,195441,355536

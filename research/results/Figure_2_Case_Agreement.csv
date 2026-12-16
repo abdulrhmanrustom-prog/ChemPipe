@@ -1,0 +1,10 @@
+category,records,cases,corrected
+Invalid and missing structures,15,15,14
+Salts and solvates,20,20,20
+Chemical normalization,20,20,20
+Duplicate identification,40,20,20
+Stereochemistry and isotope preservation,15,15,15
+Molecular filtering,30,30,30
+PAINS and BRENK alerts,20,20,20
+Scaffold representative selection,77,10,10
+Overall,237,150,149

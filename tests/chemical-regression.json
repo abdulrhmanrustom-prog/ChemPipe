@@ -1,0 +1,22 @@
+{
+  "application": "0.1.5",
+  "engine": "0.1.4",
+  "schema": 2,
+  "workflow_id": "3b8c78ff524b641682b7ae318d012caf55efaf4eebbdda2ed837706d03bff195",
+  "records": 53,
+  "retained": 31,
+  "byte_identical": {
+    "Cleaned_Database.csv": "296ec3ff6246bebe1d28b7c4aee1fa73c96e511924593a49a1a9d24e1c763bf7",
+    "Processing_Report.csv": "5df4322a8a0fca699e60fd7d2dfc33013651520d7fc634caca7e499f50dd3e8f",
+    "Cleaned_Database.sdf": "d35bb8c175e654f96624aa424c2cac0908ed51313bb818b532ad7b6f79fc8056"
+  },
+  "python": "3.12.10",
+  "packages": {
+    "rdkit": "2025.9.6",
+    "chembl-structure-pipeline": "1.2.4",
+    "numpy": "2.2.6",
+    "pillow": "11.3.0",
+    "psutil": "7.0.0",
+    "setuptools": "84.2.1"
+  }
+}

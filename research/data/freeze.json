@@ -1,0 +1,22 @@
+{
+  "config_id": "98d4d454f9468f9036904386350e6cfc145f527d8436b43cb89b3af51810749e",
+  "versions": {
+    "rdkit": "2025.9.6",
+    "chembl-structure-pipeline": "1.2.4",
+    "numpy": "2.2.6",
+    "pillow": "11.3.0",
+    "psutil": "7.0.0",
+    "setuptools": "84.2.1"
+  },
+  "modules": {
+    "chemworkflow/__init__.py": "f0709c984ea31f3ec3fc34371f1e6d2a9c04dd548cdd7a3fcedaed833a731b45",
+    "chemworkflow/config.py": "f7d65fe2abb59691ef6b6e8e165e89b728db019734fb2b110d616fc47f754ac3",
+    "chemworkflow/engine.py": "ff0d5cbf92b7753ecce5cf2528982cbb7387b1fc5ac43ddfb36ab2f1a07edb53",
+    "chemworkflow/formats.py": "6b8bec33c2beae5554ff8f49875ba1686f2a4178edb3f1f9600ccc76ccfab186",
+    "chemworkflow/profiling.py": "5f495dde5ed91a8dfc29e299c9f5c222af670b97f19ee0706a2b227a04d2fb49",
+    "chemworkflow/selection.py": "485d229aec8456082688e5764274ea070dd63dc4e07a92b87d84204d3470883f",
+    "chemworkflow/structures.py": "06f3921fdefbd724574dce77dac9a7c2fb1b66e04e33fac05f908f27cbe8b630"
+  },
+  "version": "0.1.3",
+  "preset_sha256": "9b46b5be8f9877ef02bdfab1d48310c0b66c6cfe85995977055a641ca9bf7338"
+}

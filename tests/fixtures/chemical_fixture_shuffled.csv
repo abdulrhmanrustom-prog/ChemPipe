@@ -1,0 +1,55 @@
+compound_id,compound_name,smiles,test_category,source_note,CW_status
+026,Ethylbenzene,CCc1ccccc1,scaffold,benzene framework,source metadata — preserve
+025,Benzoic acid,O=C(O)c1ccccc1,scaffold,benzene framework,source metadata — preserve
+020,Benzene,c1ccccc1,scaffold,aromatic,source metadata — preserve
+006,Lactic acid unspecified,CC(O)C(=O)O,stereo,unspecified,source metadata — preserve
+047,Invalid token,NOT_A_SMILES,invalid,intentional invalid structure,source metadata — preserve
+030,Glycerol,OCC(O)CO,acyclic,retain if eligible,source metadata — preserve
+033,Propanol,CCCO,acyclic,retain if eligible,source metadata — preserve
+003,Ethanol branched notation,C(C)O,equivalent,duplicate,source metadata — preserve
+010,2-butene unspecified,CC=CC,stereo,unspecified,source metadata — preserve
+001,Ethanol,CCO,equivalent,leading zero ID,source metadata — preserve
+NA,"Métadonnée, α",CC(C)O,metadata,"comma, Unicode and
+embedded newline",source metadata — preserve
+007,Partially specified diol,C[C@H](O)C(O)C,stereo,one unspecified center,source metadata — preserve
+036,Aspirin,CC(=O)Oc1ccccc1C(=O)O,example,ordinary molecule,source metadata — preserve
+029,Naphthalene,c1ccc2ccccc2c1,scaffold,fused rings,source metadata — preserve
+034,Ethylene glycol,OCCO,acyclic,retain if eligible,source metadata — preserve
+004,Lactic acid stereo A,C[C@H](O)C(=O)O,stereo,specified,source metadata — preserve
+037,Long alkane,CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,property_fail,MW and LogP above limits,source metadata — preserve
+005,Lactic acid stereo B,C[C@@H](O)C(=O)O,stereo,specified,source metadata — preserve
+048,Missing structure,,invalid,empty SMILES,source metadata — preserve
+008,2-butene E,C/C=C/C,stereo,specified,source metadata — preserve
+031,Urea,NC(N)=O,acyclic,retain if eligible,source metadata — preserve
+049,Whitespace structure,   ,invalid,whitespace-only SMILES,source metadata — preserve
+032,Acetone,CC(=O)C,acyclic,retain if eligible,source metadata — preserve
+014,Sodium acetate,CC(=O)[O-].[Na+],salt,recognized salt candidate,source metadata — preserve
+038,Very long valid SMILES,CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,property_fail,must not be rejected solely for length,source metadata — preserve
+DUP-ID,Butanone,CCC(C)=O,metadata,"duplicate source ID, distinct structure",source metadata — preserve
+042,Rhodanine,O=C1CSC(=S)N1,alerts,candidate; verify catalog labels,source metadata — preserve
+009,2-butene Z,C/C=C\C,stereo,specified,source metadata — preserve
+044,Glycine zwitterion,[NH3+]CC(=O)[O-],charge,charge normalization case,source metadata — preserve
+021,Benzene Kekule,C1=CC=CC=C1,equivalent,duplicate,source metadata — preserve
+023,Phenol,Oc1ccccc1,scaffold,benzene framework,source metadata — preserve
+028,Pyridine,n1ccccc1,scaffold,distinct atom-aware scaffold,source metadata — preserve
+012,Deuterated ethanol,[2H]OCC,isotope,label must survive,source metadata — preserve
+017,Acetaminophen hydrate,CC(=O)Nc1ccc(O)cc1.O,solvent,hydrate candidate,source metadata — preserve
+011,Carbon-13 ethanol,[13CH3]CO,isotope,label must survive,source metadata — preserve
+043,Tetramethylammonium,C[N+](C)(C)C,charge,permanent positive charge,source metadata — preserve
+015,Ethylamine,CCN,salt,free base,source metadata — preserve
+039,Nitrobenzene,O=[N+]([O-])c1ccccc1,alerts,candidate; verify catalog labels,source metadata — preserve
+013,Acetic acid,CC(=O)O,salt,free acid,source metadata — preserve
+016,Ethylammonium chloride,CC[NH3+].[Cl-],salt,recognized salt candidate,source metadata — preserve
+002,Ethanol reversed,OCC,equivalent,duplicate,source metadata — preserve
+022,Toluene,Cc1ccccc1,scaffold,benzene framework,source metadata — preserve
+040,Catechol,Oc1ccccc1O,alerts,candidate; verify catalog labels,source metadata — preserve
+045,Ferrocene-like disconnected representation,[Fe+2].c1cc[cH-]c1.c1cc[cH-]c1,unsupported_policy,metal chemistry policy case,source metadata — preserve
+041,Benzoquinone,O=C1C=CC(=O)C=C1,alerts,candidate; verify catalog labels,source metadata — preserve
+018,Acetaminophen,CC(=O)Nc1ccc(O)cc1,solvent,parent candidate,source metadata — preserve
+035,Caffeine,Cn1c(=O)c2c(ncn2C)n(C)c1=O,example,ordinary molecule,source metadata — preserve
+027,Cyclohexane,C1CCCCC1,scaffold,distinct ring scaffold,source metadata — preserve
+024,Aniline,Nc1ccccc1,scaffold,benzene framework,source metadata — preserve
+046,Invalid ring closure,C1CC,invalid,intentional invalid structure,source metadata — preserve
+DUP-ID,Butanol,CCCCO,metadata,"duplicate source ID, distinct structure",source metadata — preserve
+050,Impossible valence,C(C)(C)(C)(C)C,invalid,intentional invalid valence,source metadata — preserve
+019,Ambiguous organic mixture,CC(=O)Oc1ccccc1C(=O)O.Cn1c(=O)c2c(ncn2C)n(C)c1=O,mixture,requires explicit policy,source metadata — preserve

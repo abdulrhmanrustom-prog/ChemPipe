@@ -1,0 +1,238 @@
+case_id,record_id,category,smiles
+E2-001,E2-001-A,Invalid and missing structures,
+E2-002,E2-002-A,Invalid and missing structures,   
+E2-003,E2-003-A,Invalid and missing structures,C2CCC
+E2-004,E2-004-A,Invalid and missing structures,CCC(OC
+E2-005,E2-005-A,Invalid and missing structures,CC..N
+E2-006,E2-006-A,Invalid and missing structures,CO=
+E2-007,E2-007-A,Invalid and missing structures,C[O-
+E2-008,E2-008-A,Invalid and missing structures,C(C)(C)(C)(C)C
+E2-009,E2-009-A,Invalid and missing structures,CO(C)C
+E2-010,E2-010-A,Invalid and missing structures,CF(C)C
+E2-011,E2-011-A,Invalid and missing structures,[CH3:4]C
+E2-012,E2-012-A,Invalid and missing structures,CC[CH2]
+E2-013,E2-013-A,Invalid and missing structures,[Cu+2].CC(=O)[O-]
+E2-014,E2-014-A,Invalid and missing structures,O=P(O)(O)O
+E2-015,E2-015-A,Invalid and missing structures,CCOc1ccc(C#N)cc1.CCNc1ccccc1F
+E2-016,E2-016-A,Salts and solvates,CCC(=O)[O-].[Na+]
+E2-017,E2-017-A,Salts and solvates,CCCC(=O)[O-].[K+]
+E2-018,E2-018-A,Salts and solvates,O=C([O-])c1ccc(F)cc1.[Li+]
+E2-019,E2-019-A,Salts and solvates,[Na+].[Na+].[O-]C(=O)CCC(=O)[O-]
+E2-020,E2-020-A,Salts and solvates,COc1ccc([O-])cc1.[Na+]
+E2-021,E2-021-A,Salts and solvates,CC[NH3+].[Cl-]
+E2-022,E2-022-A,Salts and solvates,CCC[NH2+]C.[Br-]
+E2-023,E2-023-A,Salts and solvates,C[NH+](C)Cc1ccccc1.[Cl-]
+E2-024,E2-024-A,Salts and solvates,[Cl-].C[N+](C)(C)CCO
+E2-025,E2-025-A,Salts and solvates,CC[N+](CC)(CC)CC.[Br-]
+E2-026,E2-026-A,Salts and solvates,[Cl-].NC(=[NH2+])c1ccc(Cl)cc1
+E2-027,E2-027-A,Salts and solvates,[Cl-].[Cl-].[NH3+]CCCCCC[NH3+]
+E2-028,E2-028-A,Salts and solvates,COc1ccc(C(=O)N)cc1.O
+E2-029,E2-029-A,Salts and solvates,CCOc1ccccc1F.O.O
+E2-030,E2-030-A,Salts and solvates,CC(=O)Nc1ccc(C)cc1.CCO
+E2-031,E2-031-A,Salts and solvates,Nc1ccc(C#N)cc1.CO
+E2-032,E2-032-A,Salts and solvates,COc1ccc(C#N)cc1.CC(C)O
+E2-033,E2-033-A,Salts and solvates,Oc1ccc(C(F)(F)F)cc1.ClCCl
+E2-034,E2-034-A,Salts and solvates,CCc1ccc(O)cc1.CC(=O)C
+E2-035,E2-035-A,Salts and solvates,CCOC(=O)c1ccc(N)cc1.CCOC(=O)C
+E2-036,E2-036-A,Chemical normalization,CCS(=O)CC
+E2-037,E2-037-A,Chemical normalization,CS(=O)c1ccccc1
+E2-038,E2-038-A,Chemical normalization,O=S1CCCC1
+E2-039,E2-039-A,Chemical normalization,C[S+]([O-])CCC
+E2-040,E2-040-A,Chemical normalization,CS(=O)(=O)CC
+E2-041,E2-041-A,Chemical normalization,CCSCC
+E2-042,E2-042-A,Chemical normalization,CCN(=O)=O
+E2-043,E2-043-A,Chemical normalization,O=N(=O)c1ccc(F)cc1
+E2-044,E2-044-A,Chemical normalization,C[N+](=O)[O-]
+E2-045,E2-045-A,Chemical normalization,CCC(O)=N
+E2-046,E2-046-A,Chemical normalization,CC(O)=NC
+E2-047,E2-047-A,Chemical normalization,OC(=N)c1ccccc1
+E2-048,E2-048-A,Chemical normalization,CC(=O)NCC
+E2-049,E2-049-A,Chemical normalization,CCC[NH3+]
+E2-050,E2-050-A,Chemical normalization,C[NH+](C)CC
+E2-051,E2-051-A,Chemical normalization,[O-]c1ccc(F)cc1
+E2-052,E2-052-A,Chemical normalization,CC(C)C(=O)[O-]
+E2-053,E2-053-A,Chemical normalization,[NH3+]CCC(=O)[O-]
+E2-054,E2-054-A,Chemical normalization,C[N+](C)(C)CC(=O)[O-]
+E2-055,E2-055-A,Chemical normalization,[O-][n+]1ccccc1
+E2-056,E2-056-A,Duplicate identification,CCCO
+E2-056,E2-056-B,Duplicate identification,OCCC
+E2-057,E2-057-A,Duplicate identification,CC(C)O
+E2-057,E2-057-B,Duplicate identification,OC(C)C
+E2-058,E2-058-A,Duplicate identification,C1CCCCC1
+E2-058,E2-058-B,Duplicate identification,C2CCCCC2
+E2-059,E2-059-A,Duplicate identification,c1ccccc1F
+E2-059,E2-059-B,Duplicate identification,FC1=CC=CC=C1
+E2-060,E2-060-A,Duplicate identification,CCNCC
+E2-060,E2-060-B,Duplicate identification,N(CC)CC
+E2-061,E2-061-A,Duplicate identification,O=C(O)c1ccccc1
+E2-061,E2-061-B,Duplicate identification,[Na+].[O-]C(=O)c1ccccc1
+E2-062,E2-062-A,Duplicate identification,NCCc1ccccc1
+E2-062,E2-062-B,Duplicate identification,[Cl-].[NH3+]CCc1ccccc1
+E2-063,E2-063-A,Duplicate identification,NC(=O)c1ccc(F)cc1
+E2-063,E2-063-B,Duplicate identification,O.NC(=O)c1ccc(F)cc1
+E2-064,E2-064-A,Duplicate identification,CCS(=O)C
+E2-064,E2-064-B,Duplicate identification,C[S+]([O-])CC
+E2-065,E2-065-A,Duplicate identification,N[C@@H](C)C(=O)O
+E2-065,E2-065-B,Duplicate identification,C[C@H](N)C(=O)O
+E2-066,E2-066-A,Duplicate identification,CCCO
+E2-066,E2-066-B,Duplicate identification,CC(C)O
+E2-067,E2-067-A,Duplicate identification,CCOC
+E2-067,E2-067-B,Duplicate identification,CCCO
+E2-068,E2-068-A,Duplicate identification,Cc1ccccc1F
+E2-068,E2-068-B,Duplicate identification,Cc1ccc(F)cc1
+E2-069,E2-069-A,Duplicate identification,CCN
+E2-069,E2-069-B,Duplicate identification,[13CH3]CN
+E2-070,E2-070-A,Duplicate identification,[13CH3]CO
+E2-070,E2-070-B,Duplicate identification,C[13CH2]O
+E2-071,E2-071-A,Duplicate identification,C[C@H](F)Cl
+E2-071,E2-071-B,Duplicate identification,C[C@@H](F)Cl
+E2-072,E2-072-A,Duplicate identification,C[C@H](Br)F
+E2-072,E2-072-B,Duplicate identification,CC(Br)F
+E2-073,E2-073-A,Duplicate identification,F/C=C/Cl
+E2-073,E2-073-B,Duplicate identification,F/C=C\Cl
+E2-074,E2-074-A,Duplicate identification,CC(=O)C
+E2-074,E2-074-B,Duplicate identification,C=C(O)C
+E2-075,E2-075-A,Duplicate identification,NCCO
+E2-075,E2-075-B,Duplicate identification,NCC[18OH]
+E2-076,E2-076-A,Stereochemistry and isotope preservation,N[C@@H](CO)C(=O)O
+E2-077,E2-077-A,Stereochemistry and isotope preservation,N[C@H](CO)C(=O)O
+E2-078,E2-078-A,Stereochemistry and isotope preservation,C[C@H](O)[C@@H](N)C(=O)O
+E2-079,E2-079-A,Stereochemistry and isotope preservation,C[C@@H](O)[C@@H](N)C(=O)O
+E2-080,E2-080-A,Stereochemistry and isotope preservation,CC(O)[C@@H](N)C(=O)O
+E2-081,E2-081-A,Stereochemistry and isotope preservation,CCC(O)C
+E2-082,E2-082-A,Stereochemistry and isotope preservation,CC/C=C/CO
+E2-083,E2-083-A,Stereochemistry and isotope preservation,CC/C=C\CO
+E2-084,E2-084-A,Stereochemistry and isotope preservation,CCC=CCO
+E2-085,E2-085-A,Stereochemistry and isotope preservation,[2H]C([2H])([2H])C(=O)O
+E2-086,E2-086-A,Stereochemistry and isotope preservation,CC[15NH2]
+E2-087,E2-087-A,Stereochemistry and isotope preservation,CC(=[18O])O
+E2-088,E2-088-A,Stereochemistry and isotope preservation,[13CH3][C@H](F)CO
+E2-089,E2-089-A,Stereochemistry and isotope preservation,O=C(O)[C@H](O)[C@H](O)C(=O)O
+E2-090,E2-090-A,Stereochemistry and isotope preservation,[13cH]1ccccc1
+E2-091,E2-091-A,Molecular filtering,CC(=O)OC1=CC=CC=C1C(=O)O
+E2-092,E2-092-A,Molecular filtering,CC(=O)NC1=CC=C(C=C1)O
+E2-093,E2-093-A,Molecular filtering,CN1C=NC2=C1C(=O)N(C(=O)N2C)C
+E2-094,E2-094-A,Molecular filtering,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O
+E2-095,E2-095-A,Molecular filtering,C1=CC=C(C(=C1)C(=O)O)O
+E2-096,E2-096-A,Molecular filtering,C([C@@H]1[C@H]([C@@H]([C@H](C(O1)O)O)O)O)O
+E2-097,E2-097-A,Molecular filtering,CC1=CC2=C(C=C1C)N(C3=NC(=O)NC(=O)C3=N2)C[C@@H]([C@@H]([C@@H](COP(=O)(O)OP(=O)(O)OC[C@@H]4[C@H]([C@H]([C@@H](O4)N5C=NC6=C(N=CN=C65)N)O)O)O)O)O
+E2-098,E2-098-A,Molecular filtering,CS(=O)(=O)C1=CC=C(C=C1)C2=C(C(=O)OC2)C3=CC=CC=C3
+E2-099,E2-099-A,Molecular filtering,CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O)O[C@H]3[C@H](C=C4)O
+E2-100,E2-100-A,Molecular filtering,CN1C2=C(C(=O)N(C1=O)C)NC=N2
+E2-101,E2-101-A,Molecular filtering,CC1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F
+E2-102,E2-102-A,Molecular filtering,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=C(C=C3)O)N)C(=O)O)C
+E2-103,E2-103-A,Molecular filtering,CCC1=C2C(=CC=C1)C3=C(N2)C(OCC3)(CC)CC(=O)O
+E2-104,E2-104-A,Molecular filtering,C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O
+E2-105,E2-105-A,Molecular filtering,CCCC1=NN(C2=C1N=C(NC2=O)C3=C(C=CC(=C3)S(=O)(=O)N4CCN(CC4)C)OCC)C
+E2-106,E2-106-A,Molecular filtering,CCCCCCCCCCC
+E2-107,E2-107-A,Molecular filtering,CCCCCCCCCCCCCCCC
+E2-108,E2-108-A,Molecular filtering,OCCOCCOCCOCCOCCO
+E2-109,E2-109-A,Molecular filtering,OCCOCCOCCOCCO
+E2-110,E2-110-A,Molecular filtering,OCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO
+E2-111,E2-111-A,Molecular filtering,OCC(O)C(O)C(O)C(O)CO
+E2-112,E2-112-A,Molecular filtering,OCC(O)C(O)C(O)CO
+E2-113,E2-113-A,Molecular filtering,NC(=O)CC(NC(=O)CC(N)=O)C(N)=O
+E2-114,E2-114-A,Molecular filtering,IC(I)(I)I
+E2-115,E2-115-A,Molecular filtering,BrC(Br)(Br)Br
+E2-116,E2-116-A,Molecular filtering,C1CCCCCCCCCCC1
+E2-117,E2-117-A,Molecular filtering,CC#N
+E2-118,E2-118-A,Molecular filtering,O=S(=O)(N)c1ccc(N)cc1
+E2-119,E2-119-A,Molecular filtering,O=P(O)(O)OCCO
+E2-120,E2-120-A,Molecular filtering,COc1ccccc1OC
+E2-121,E2-121-A,PAINS and BRENK alerts,Cc1ccc(O)c(O)c1
+E2-122,E2-122-A,PAINS and BRENK alerts,Oc1ccc(Cl)cc1O
+E2-123,E2-123-A,PAINS and BRENK alerts,O=C1C=CC(=O)C=C1
+E2-124,E2-124-A,PAINS and BRENK alerts,CC1=CC(=O)C=CC1=O
+E2-125,E2-125-A,PAINS and BRENK alerts,Oc1ccccc1C=NNC
+E2-126,E2-126-A,PAINS and BRENK alerts,CN(C)c1ccc(N)cc1
+E2-127,E2-127-A,PAINS and BRENK alerts,c1ccc(N=Nc2ccccc2)cc1
+E2-128,E2-128-A,PAINS and BRENK alerts,O=Cc1ccc(O)c(O)c1
+E2-129,E2-129-A,PAINS and BRENK alerts,CC(=O)Cl
+E2-130,E2-130-A,PAINS and BRENK alerts,CCCS
+E2-131,E2-131-A,PAINS and BRENK alerts,CC1CO1
+E2-132,E2-132-A,PAINS and BRENK alerts,C#CCCO
+E2-133,E2-133-A,PAINS and BRENK alerts,O=Cc1ccccc1
+E2-134,E2-134-A,PAINS and BRENK alerts,O=[N+]([O-])c1ccccc1
+E2-135,E2-135-A,PAINS and BRENK alerts,Clc1ccccn1
+E2-136,E2-136-A,PAINS and BRENK alerts,Oc1cccc(O)c1
+E2-137,E2-137-A,PAINS and BRENK alerts,COc1ccccc1O
+E2-138,E2-138-A,PAINS and BRENK alerts,CCC(=O)N
+E2-139,E2-139-A,PAINS and BRENK alerts,CCCOC
+E2-140,E2-140-A,PAINS and BRENK alerts,OCC1CCCCC1
+E2-141,E2-141-A,Scaffold representative selection,Cc1ccccc1
+E2-141,E2-141-B,Scaffold representative selection,CCc1ccccc1
+E2-141,E2-141-C,Scaffold representative selection,CCCc1ccccc1
+E2-141,E2-141-D,Scaffold representative selection,Fc1ccccc1
+E2-141,E2-141-E,Scaffold representative selection,Clc1ccccc1
+E2-141,E2-141-F,Scaffold representative selection,Brc1ccccc1
+E2-141,E2-141-G,Scaffold representative selection,OCCOCCOc1ccccc1
+E2-141,E2-141-H,Scaffold representative selection,NC(=O)CCCOCCc1ccccc1
+E2-141,E2-141-I,Scaffold representative selection,O=C(O)CCOCCNc1ccccc1
+E2-142,E2-142-A,Scaffold representative selection,Cc1ccncc1
+E2-142,E2-142-B,Scaffold representative selection,CCc1ccncc1
+E2-142,E2-142-C,Scaffold representative selection,COc1ccncc1
+E2-142,E2-142-D,Scaffold representative selection,Fc1ccncc1
+E2-142,E2-142-E,Scaffold representative selection,Clc1ccncc1
+E2-142,E2-142-F,Scaffold representative selection,Brc1ccncc1
+E2-142,E2-142-G,Scaffold representative selection,OCCOCCOc1ccncc1
+E2-142,E2-142-H,Scaffold representative selection,NC(=O)CCCOCCc1ccncc1
+E2-142,E2-142-I,Scaffold representative selection,O=C(O)CCOCCNc1ccncc1
+E2-143,E2-143-A,Scaffold representative selection,CC1CCCCC1
+E2-143,E2-143-B,Scaffold representative selection,CCC1CCCCC1
+E2-143,E2-143-C,Scaffold representative selection,CCCC1CCCCC1
+E2-143,E2-143-D,Scaffold representative selection,OC1CCCCC1
+E2-143,E2-143-E,Scaffold representative selection,NC1CCCCC1
+E2-143,E2-143-F,Scaffold representative selection,OCCOCCOC1CCCCC1
+E2-143,E2-143-G,Scaffold representative selection,NC(=O)CCCOCCC1CCCCC1
+E2-143,E2-143-H,Scaffold representative selection,O=C(O)CCOCCNC1CCCCC1
+E2-144,E2-144-A,Scaffold representative selection,CC1CCCC1
+E2-144,E2-144-B,Scaffold representative selection,CCC1CCCC1
+E2-144,E2-144-C,Scaffold representative selection,CCCC1CCCC1
+E2-144,E2-144-D,Scaffold representative selection,OC1CCCC1
+E2-144,E2-144-E,Scaffold representative selection,FC1CCCC1
+E2-145,E2-145-A,Scaffold representative selection,Cc1ccc2ccccc2c1
+E2-145,E2-145-B,Scaffold representative selection,CCc1ccc2ccccc2c1
+E2-145,E2-145-C,Scaffold representative selection,COc1ccc2ccccc2c1
+E2-145,E2-145-D,Scaffold representative selection,Fc1ccc2ccccc2c1
+E2-145,E2-145-E,Scaffold representative selection,Clc1ccc2ccccc2c1
+E2-145,E2-145-F,Scaffold representative selection,OCCOCCOc1ccc2ccccc2c1
+E2-145,E2-145-G,Scaffold representative selection,NC(=O)CCCOCCc1ccc2ccccc2c1
+E2-145,E2-145-H,Scaffold representative selection,O=C(O)CCOCCNc1ccc2ccccc2c1
+E2-146,E2-146-A,Scaffold representative selection,Cc1ccsc1
+E2-146,E2-146-B,Scaffold representative selection,CCc1ccsc1
+E2-146,E2-146-C,Scaffold representative selection,CCCc1ccsc1
+E2-146,E2-146-D,Scaffold representative selection,Brc1ccsc1
+E2-146,E2-146-E,Scaffold representative selection,Clc1ccsc1
+E2-146,E2-146-F,Scaffold representative selection,OCCOCCOc1ccsc1
+E2-146,E2-146-G,Scaffold representative selection,NC(=O)CCCOCCc1ccsc1
+E2-146,E2-146-H,Scaffold representative selection,O=C(O)CCOCCNc1ccsc1
+E2-147,E2-147-A,Scaffold representative selection,Cc1ccoc1
+E2-147,E2-147-B,Scaffold representative selection,CCc1ccoc1
+E2-147,E2-147-C,Scaffold representative selection,CCCc1ccoc1
+E2-147,E2-147-D,Scaffold representative selection,Fc1ccoc1
+E2-147,E2-147-E,Scaffold representative selection,Brc1ccoc1
+E2-147,E2-147-F,Scaffold representative selection,OCCOCCOc1ccoc1
+E2-147,E2-147-G,Scaffold representative selection,NC(=O)CCCOCCc1ccoc1
+E2-147,E2-147-H,Scaffold representative selection,O=C(O)CCOCCNc1ccoc1
+E2-148,E2-148-A,Scaffold representative selection,CC1CCOCC1
+E2-148,E2-148-B,Scaffold representative selection,CCC1CCOCC1
+E2-148,E2-148-C,Scaffold representative selection,CCCC1CCOCC1
+E2-148,E2-148-D,Scaffold representative selection,OC1CCOCC1
+E2-148,E2-148-E,Scaffold representative selection,FC1CCOCC1
+E2-148,E2-148-F,Scaffold representative selection,OCCOCCOC1CCOCC1
+E2-148,E2-148-G,Scaffold representative selection,NC(=O)CCCOCCC1CCOCC1
+E2-148,E2-148-H,Scaffold representative selection,O=C(O)CCOCCNC1CCOCC1
+E2-149,E2-149-A,Scaffold representative selection,Cc1ccc(-c2ccccc2)cc1
+E2-149,E2-149-B,Scaffold representative selection,COc1ccc(-c2ccccc2)cc1
+E2-149,E2-149-C,Scaffold representative selection,Oc1ccc(-c2ccccc2)cc1
+E2-149,E2-149-D,Scaffold representative selection,Fc1ccc(-c2ccccc2)cc1
+E2-149,E2-149-E,Scaffold representative selection,Nc1ccc(-c2ccccc2)cc1
+E2-149,E2-149-F,Scaffold representative selection,OCCOCCOc1ccc(-c2ccccc2)cc1
+E2-149,E2-149-G,Scaffold representative selection,NC(=O)CCCOCCc1ccc(-c2ccccc2)cc1
+E2-149,E2-149-H,Scaffold representative selection,O=C(O)CCOCCNc1ccc(-c2ccccc2)cc1
+E2-150,E2-150-A,Scaffold representative selection,CCCO
+E2-150,E2-150-B,Scaffold representative selection,CCCCO
+E2-150,E2-150-C,Scaffold representative selection,CCCCOC
+E2-150,E2-150-D,Scaffold representative selection,CCCN
+E2-150,E2-150-E,Scaffold representative selection,CCOCC
+E2-150,E2-150-F,Scaffold representative selection,CC(C)CO

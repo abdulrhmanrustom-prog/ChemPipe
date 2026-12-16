@@ -1,0 +1,15 @@
+.venv/
+.chemworkflow-env/
+windows-wheels/
+__pycache__/
+*.py[cod]
+*.sqlite3*
+.env
+.DS_Store
+.pytest_cache/
+build/
+dist/
+results/
+/research/generated/
+
+!research/results/

@@ -1,0 +1,6 @@
+rdkit==2025.9.6
+chembl-structure-pipeline==1.2.4
+numpy==2.2.6
+pillow==11.3.0
+psutil==7.0.0
+setuptools==84.2.1

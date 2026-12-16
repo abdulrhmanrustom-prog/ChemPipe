@@ -1,0 +1,132 @@
+[
+  {
+    "key": "2",
+    "title": "Chemical Validation and Reproducibility Outcomes of ChemPipe",
+    "headers": [
+      "Validation component",
+      "Cases or\ncomparisons",
+      "Agreement, n",
+      "Agreement\n(%)"
+    ],
+    "rows": [
+      [
+        "Chemical reference case agreement",
+        "150",
+        "149",
+        "99.33"
+      ],
+      [
+        "Repeated execution",
+        "300",
+        "300",
+        "100.00"
+      ],
+      [
+        "Input-order independence",
+        "1,500",
+        "1,500",
+        "100.00"
+      ]
+    ],
+    "widths": [
+      219,
+      94,
+      88,
+      76
+    ],
+    "note": "The 150 cases comprised 237 molecular records. ChemPipe excluded the copper-containing structure (E2-013) during validation rather than at the expected standardization stage. Each case was compared with two repeat runs and ten input-order permutations.",
+    "left": [
+      0
+    ],
+    "land": false
+  },
+  {
+    "key": "3",
+    "title": "Chemical Library Reduction and Scaffold Retention in COCONUT",
+    "headers": [
+      "Outcome",
+      "Result"
+    ],
+    "widths": [
+      337,
+      155
+    ],
+    "note": "COCONUT = Collection of Open Natural Products. Overall reduction uses the original 738,793 records. All 68,049 eligible nonempty scaffolds were retained. PAINS (pan-assay interference compounds) and BRENK structural alert percentages use the 355,536 eligible compounds. The two alert categories overlap. Neither alert excluded compounds.",
+    "left": [
+      0
+    ],
+    "land": false
+  },
+  {
+    "key": "4",
+    "title": "Known-Active Compound Retention and Enrichment in LIT-PCBA",
+    "headers": [
+      "Outcome",
+      "Result"
+    ],
+    "widths": [
+      337,
+      155
+    ],
+    "note": "LIT-PCBA is the PubChem screening benchmark. Medians give each target equal weight. IQR = interquartile range, shown as the first and third quartiles. Total and known-active retention use all evaluable identities and the known-active subset, respectively. Enrichment is final divided by initial active prevalence. Advantages are median differences in percentage points (pp) between ChemPipe and the mean of 100 size-matched random draws per target. Whole-workflow draws use all evaluable identities. Scaffold-stage draws use only eligible identities. Active retention uses the active count in the corresponding pool.",
+    "left": [
+      0
+    ],
+    "land": false
+  },
+  {
+    "key": "5",
+    "title": "Comparative Structural Diversity and Representative Coverage of\nChemPipe, Random, and MaxMin Selection",
+    "headers": [
+      "Metric",
+      "ChemPipe",
+      "Random",
+      "MaxMin"
+    ],
+    "widths": [
+      207,
+      72,
+      164,
+      61
+    ],
+    "note": "Each method selected 8,056 of 10,000 compounds. Random entries are means [2.5th, 97.5th percentiles] across 100 size-matched draws. These empirical 95% ranges describe selection variability. Retention uses 6,097 eligible nonempty scaffolds. Maximum frequency is the largest number of selected compounds sharing one nonempty scaffold. The score counts the Ghose, Egan and Muegge rules satisfied (0–3). Nearest similarity is the highest fingerprint Tanimoto similarity to a selected compound. The full set includes self-matches. Each method excludes its own subset of 1,944 compounds.",
+    "left": [
+      0
+    ],
+    "land": false,
+    "labels": [
+      "Unique nonempty scaffolds",
+      "Scaffold retention (%)",
+      "Maximum scaffold frequency",
+      "Mean pairwise Tanimoto distance",
+      "Mean rule-compliance score",
+      "Mean nearest similarity — all compounds",
+      "Mean nearest similarity — excluded compounds"
+    ]
+  },
+  {
+    "key": "6",
+    "title": "Computational Performance of ChemPipe Across Increasing Chemical Library Sizes",
+    "headers": [
+      "Input\ncompounds",
+      "Processing time\n(s), mean ± SD",
+      "Throughput\n(compounds/s),\nmean ± SD",
+      "Sampled peak\nRSS (MiB),\nmean ± SD",
+      "Retained\ncompounds",
+      "Reduction\n(%)",
+      "Maximum\nscaffold\nfrequency"
+    ],
+    "widths": [
+      86,
+      122,
+      117,
+      104,
+      86,
+      78,
+      86
+    ],
+    "note": "Each input size had five completed repetitions (20 runs). SD = sample standard deviation. RSS = resident set size of the sampled process in mebibytes (MiB). Reduction uses the input count. Maximum frequency is the largest number of retained compounds sharing a nonempty scaffold. The runs used ChemPipe engines 0.1.1 and 0.1.4 on Windows 11 (build 26300), with one worker and 256 records per chunk. The benchmark records do not identify the processor, core count, installed memory or storage type.",
+    "left": [],
+    "land": true
+  }
+]

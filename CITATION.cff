@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software version and record the full Workflow ID with your results."
+title: ChemPipe
+type: software
+version: 1.0.0
+authors:
+  - name: ChemPipe contributors
+license: MIT
+date-released: 2026-12-15
+repository-code: "https://github.com/abdulrhmanrustom-prog/ChemPipe"
+abstract: "Local, configurable chemical database curation with RDKit and ChEMBL-based standardization."

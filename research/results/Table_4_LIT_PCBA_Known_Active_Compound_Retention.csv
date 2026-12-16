@@ -1,0 +1,9 @@
+﻿outcome,value,unit,q1,q3,numerator,denominator
+Biological targets,15,count,,,,
+Median total identity retention (IQR),49.25085227378112600,%,45.28507432644439700,55.773237997957100,,
+Median known-active retention (IQR),58.6904761904761900,%,52.3562834224598900,69.0909090909090900,,
+Median enrichment factor,1.1884386762314567,fold,,,,
+Median advantage over whole-workflow random selection,10.03113553113553800,pp,,,,
+Median advantage over scaffold-stage random selection,14.10472541507023500,pp,,,,
+Targets exceeding the whole-workflow random mean,12,targets,,,12,15
+Targets exceeding the scaffold-stage random mean,14,targets,,,14,15

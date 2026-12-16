@@ -1,0 +1,70 @@
+{
+  "Chemical standardization": [
+    {
+      "citation": "Bento AP, Hersey A, Félix E, Landrum G, Gaulton A, Atkinson F, Bellis LJ, De Veij M, Leach AR. An open source chemical structure curation pipeline using RDKit. J Cheminform. 2020;12:51.",
+      "url": "https://doi.org/10.1186/s13321-020-00456-1"
+    }
+  ],
+  "Molecular descriptors": [
+    {
+      "citation": "Wildman SA, Crippen GM. Prediction of Physicochemical Parameters by Atomic Contributions. Journal of Chemical Information and Computer Sciences. 1999;39:868-873.",
+      "url": "https://doi.org/10.1021/ci990307l"
+    }
+  ],
+  "Drug-likeness rules": [
+    {
+      "citation": "Lipinski CA, Lombardo F, Dominy BW, Feeney PJ. Experimental and computational approaches to estimate solubility and permeability in drug discovery and development settings. Advanced Drug Delivery Reviews. 1997;23:3-25.",
+      "url": "https://doi.org/10.1016/S0169-409X(96)00423-1"
+    },
+    {
+      "citation": "Veber DF, Johnson SR, Cheng HY, Smith BR, Ward KW, Kopple KD. Molecular properties that influence the oral bioavailability of drug candidates. J Med Chem. 2002;45:2615-2623.",
+      "url": "https://doi.org/10.1021/jm020017n"
+    },
+    {
+      "citation": "Ghose AK, Viswanadhan VN, Wendoloski JJ. A knowledge-based approach in designing combinatorial or medicinal chemistry libraries for drug discovery. 1. A qualitative and quantitative characterization of known drug databases. J Comb Chem. 1999;1:55-68.",
+      "url": "https://doi.org/10.1021/cc9800071"
+    },
+    {
+      "citation": "Egan WJ, Merz KM, Baldwin JJ. Prediction of drug absorption using multivariate statistics. J Med Chem. 2000;43:3867-3877.",
+      "url": "https://doi.org/10.1021/jm000292e"
+    },
+    {
+      "citation": "Muegge I, Heald SL, Brittelli D. Simple selection criteria for drug-like chemical matter. J Med Chem. 2001;44:1841-1846.",
+      "url": "https://doi.org/10.1021/jm015507e"
+    },
+    {
+      "citation": "Daina A, Michielin O, Zoete V. SwissADME: a free web tool to evaluate pharmacokinetics, drug-likeness and medicinal chemistry friendliness of small molecules. Sci Rep. 2017;7:42717.",
+      "url": "https://doi.org/10.1038/srep42717"
+    }
+  ],
+  "Structural alert screening": [
+    {
+      "citation": "Baell JB, Holloway GA. New substructure filters for removal of pan assay interference compounds (PAINS) from screening libraries and for their exclusion in bioassays. J Med Chem. 2010;53:2719-2740.",
+      "url": "https://doi.org/10.1021/jm901137j"
+    },
+    {
+      "citation": "Brenk R, Schipani A, James D, Krasowski A, Gilbert IH, Frearson J, Wyatt PG. Lessons learnt from assembling screening libraries for drug discovery for neglected diseases. ChemMedChem. 2008;3:435-444.",
+      "url": "https://doi.org/10.1002/cmdc.200700139"
+    },
+    {
+      "citation": "Capuzzi SJ, Muratov EN, Tropsha A. Phantom PAINS: Problems with the Utility of Alerts for Pan-Assay INterference CompoundS. J Chem Inf Model. 2017;57:417-427.",
+      "url": "https://doi.org/10.1021/acs.jcim.6b00465"
+    }
+  ],
+  "Molecular scaffolds and representative selection": [
+    {
+      "citation": "Bemis GW, Murcko MA. The properties of known drugs. 1. Molecular frameworks. J Med Chem. 1996;39:2887-2893.",
+      "url": "https://doi.org/10.1021/jm9602928"
+    }
+  ],
+  "Cheminformatics software and computational implementation": [
+    {
+      "citation": "RDKit contributors. RDKit: Open-source cheminformatics software. Release 2025.09.6.",
+      "url": "https://www.rdkit.org/"
+    },
+    {
+      "citation": "ChEMBL team. ChEMBL Structure Pipeline. Release 1.2.4.",
+      "url": "https://github.com/chembl/ChEMBL_Structure_Pipeline"
+    }
+  ]
+}

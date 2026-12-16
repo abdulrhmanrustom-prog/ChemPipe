@@ -1,0 +1,472 @@
+{
+  "COCONUT": {
+    "release": "December 2026",
+    "acquired": "2026-12-12",
+    "archive": "https://coconut.s3.uni-jena.de/prod/downloads/2026-12/coconut_csv-12-2026.zip",
+    "sha256": "157a3872a122efca14d948b84b48bd9fb854c6e248de0dcf0a32fc68d85069d3",
+    "headers": {
+      "Date": [
+        "Sat, 12 Dec 2026 11:23:15 GMT"
+      ],
+      "Last-Modified": [
+        "Tue, 01 Dec 2026 01:33:29 GMT"
+      ],
+      "Content-Length": [
+        "247959576"
+      ],
+      "ETag": [
+        "\"a917bb8929264e1b32008782585afc9d-30\""
+      ]
+    }
+  },
+  "LIT_PCBA": {
+    "landing_page": "https://drugdesign.unistra.fr/LIT-PCBA/index.html",
+    "archive": "https://drugdesign.unistra.fr/LIT-PCBA/Files/full_data.tgz",
+    "variant": "Full data, not AVE",
+    "date": [
+      "Sat, 12 Dec 2026 12:45:57 GMT"
+    ],
+    "last_modified": [
+      "Mon, 23 Mar 2020 16:30:48 GMT"
+    ],
+    "sha256": "93467a5b2a51d303ae7a5e84aa66aae7f371e0502adb006d24aa68905b2b9a7d",
+    "html_sha256": "a2203612b553236d7f01da5573389d439d2f7aa0436080412f27da882e086e5e",
+    "acquired": "2026-12-12",
+    "members": [
+      {
+        "target": "ADRB2",
+        "index": "1",
+        "AID": "492947",
+        "site_name": "ADRB2",
+        "member": "ADRB2/actives.smi",
+        "group": "actives",
+        "publisher_rows": "17",
+        "rows": "17",
+        "empty": "0",
+        "sha256": "8367b8fcb8fe83435e923ce990a15fd200c9ce826a8253cfdc990e3646d41787"
+      },
+      {
+        "target": "ADRB2",
+        "index": "1",
+        "AID": "492947",
+        "site_name": "ADRB2",
+        "member": "ADRB2/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "311748",
+        "rows": "312483",
+        "empty": "0",
+        "sha256": "5f86bd4b2b4a4fd61055f0d71fe0ddb5f74fca01b6ee1ab2ab754fc9538696bd"
+      },
+      {
+        "target": "ALDH1",
+        "index": "2",
+        "AID": "1030",
+        "site_name": "ALDH1",
+        "member": "ALDH1/actives.smi",
+        "group": "actives",
+        "publisher_rows": "5363",
+        "rows": "7168",
+        "empty": "0",
+        "sha256": "7b0e42f1a192566958217859f12f5143c48a61ccfac9194bcd048fa191c01763"
+      },
+      {
+        "target": "ALDH1",
+        "index": "2",
+        "AID": "1030",
+        "site_name": "ALDH1",
+        "member": "ALDH1/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "101874",
+        "rows": "137965",
+        "empty": "0",
+        "sha256": "499840c6f08a091db1a5fbb7238ee989117392db1fb37038717d6cf9d558338b"
+      },
+      {
+        "target": "ESR1_ago",
+        "index": "3",
+        "AID": "743075",
+        "site_name": "ESR_ago",
+        "member": "ESR1_ago/actives.smi",
+        "group": "actives",
+        "publisher_rows": "13",
+        "rows": "13",
+        "empty": "0",
+        "sha256": "19f03379d61a8e3532e40fd55aa99bd27ece14bfe2906aa49d8959f06b58df03"
+      },
+      {
+        "target": "ESR1_ago",
+        "index": "3",
+        "AID": "743075",
+        "site_name": "ESR_ago",
+        "member": "ESR1_ago/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "4378",
+        "rows": "5583",
+        "empty": "0",
+        "sha256": "a74d49a889ecfc842711c1678227134fcb9d890069fbd8ec66d4ccdb73679285"
+      },
+      {
+        "target": "ESR1_ant",
+        "index": "4",
+        "AID": "743080",
+        "site_name": "ESR_antago",
+        "member": "ESR1_ant/actives.smi",
+        "group": "actives",
+        "publisher_rows": "88",
+        "rows": "102",
+        "empty": "0",
+        "sha256": "99755097e82f6fa2e37603c53590be7bc5551387f11fb19fac4b20050351c3c9"
+      },
+      {
+        "target": "ESR1_ant",
+        "index": "4",
+        "AID": "743080",
+        "site_name": "ESR_antago",
+        "member": "ESR1_ant/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "3820",
+        "rows": "4948",
+        "empty": "0",
+        "sha256": "ec66541e519f80ff2a5bd86a4128f42b40198c94eba8ee1fe0bae3ab2235fcdf"
+      },
+      {
+        "target": "FEN1",
+        "index": "5",
+        "AID": "588795",
+        "site_name": "FEN1",
+        "member": "FEN1/actives.smi",
+        "group": "actives",
+        "publisher_rows": "360",
+        "rows": "369",
+        "empty": "0",
+        "sha256": "5e5ee96fef1103845361b70524216a89fd1c9c51bbb390b33a2600b07edfaaf6"
+      },
+      {
+        "target": "FEN1",
+        "index": "5",
+        "AID": "588795",
+        "site_name": "FEN1",
+        "member": "FEN1/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "350718",
+        "rows": "355402",
+        "empty": "0",
+        "sha256": "04328b919b27144844f7f89ec4460ac8fd0e83ad11aa2f73f720616e18b31495"
+      },
+      {
+        "target": "GBA",
+        "index": "6",
+        "AID": "2101",
+        "site_name": "GBA",
+        "member": "GBA/actives.smi",
+        "group": "actives",
+        "publisher_rows": "163",
+        "rows": "166",
+        "empty": "0",
+        "sha256": "cffc6cea8b4bcae1590725e5c1ed5681660186bcf247a8fb0bcbdf1ab849399f"
+      },
+      {
+        "target": "GBA",
+        "index": "6",
+        "AID": "2101",
+        "site_name": "GBA",
+        "member": "GBA/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "291241",
+        "rows": "296052",
+        "empty": "0",
+        "sha256": "ff5389a8e3f75daade04705e78f6ac3344e6bcd35dc03fe7e9dad82f82f99df8"
+      },
+      {
+        "target": "IDH1",
+        "index": "7",
+        "AID": "602179",
+        "site_name": "IDH1",
+        "member": "IDH1/actives.smi",
+        "group": "actives",
+        "publisher_rows": "39",
+        "rows": "39",
+        "empty": "0",
+        "sha256": "e4ff8cd9fd166ea3c5ec683053805c634a9df17c9ec028d004d55099e542205e"
+      },
+      {
+        "target": "IDH1",
+        "index": "7",
+        "AID": "602179",
+        "site_name": "IDH1",
+        "member": "IDH1/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "358757",
+        "rows": "362049",
+        "empty": "0",
+        "sha256": "0e72bc5c7fba4491268848b9703ca4e1011fdbdd924650efe6e9bc1fefe741de"
+      },
+      {
+        "target": "KAT2A",
+        "index": "8",
+        "AID": "504327",
+        "site_name": "KAT2A",
+        "member": "KAT2A/actives.smi",
+        "group": "actives",
+        "publisher_rows": "194",
+        "rows": "194",
+        "empty": "0",
+        "sha256": "1ea1d77a5a1d9c413a022c4b0dd9337f3bf86291f54ecd331c877e6c7ed14521"
+      },
+      {
+        "target": "KAT2A",
+        "index": "8",
+        "AID": "504327",
+        "site_name": "KAT2A",
+        "member": "KAT2A/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "342729",
+        "rows": "348548",
+        "empty": "0",
+        "sha256": "7d06b4cfd5f80436a7d9cd2feba002c42cbb7bd7520c16b51a790b640c8b3597"
+      },
+      {
+        "target": "MAPK1",
+        "index": "9",
+        "AID": "995",
+        "site_name": "MAPK1",
+        "member": "MAPK1/actives.smi",
+        "group": "actives",
+        "publisher_rows": "308",
+        "rows": "308",
+        "empty": "0",
+        "sha256": "26703589d4db940eb9415859560edd304c4c37dc9e55d24e2e740749d0a61f9b"
+      },
+      {
+        "target": "MAPK1",
+        "index": "9",
+        "AID": "995",
+        "site_name": "MAPK1",
+        "member": "MAPK1/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "61567",
+        "rows": "62629",
+        "empty": "0",
+        "sha256": "aea6dec0f0a71a3a978812089d3c8e2a5a71fc71a0fca6a062f12df2f4650876"
+      },
+      {
+        "target": "MTORC1",
+        "index": "10",
+        "AID": "493208",
+        "site_name": "MTORC1",
+        "member": "MTORC1/actives.smi",
+        "group": "actives",
+        "publisher_rows": "97",
+        "rows": "97",
+        "empty": "0",
+        "sha256": "3f55ecc2c9c34e78ecfe4f5d64c65f75ad2b35cf74e184a1723cefc52269c0aa"
+      },
+      {
+        "target": "MTORC1",
+        "index": "10",
+        "AID": "493208",
+        "site_name": "MTORC1",
+        "member": "MTORC1/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "32972",
+        "rows": "32972",
+        "empty": "0",
+        "sha256": "b3ab1b5486a19016cf0ecdec32de5f72f1fca1d8531ef25e0f88ada91e177d7a"
+      },
+      {
+        "target": "OPRK1",
+        "index": "11",
+        "AID": "1777",
+        "site_name": "OPRK1",
+        "member": "OPRK1/actives.smi",
+        "group": "actives",
+        "publisher_rows": "24",
+        "rows": "24",
+        "empty": "0",
+        "sha256": "3c14e927b8b432d89df700527153b2a3c4d5e7e26f844d0f114d4cb2f805940f"
+      },
+      {
+        "target": "OPRK1",
+        "index": "11",
+        "AID": "1777",
+        "site_name": "OPRK1",
+        "member": "OPRK1/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "269475",
+        "rows": "269816",
+        "empty": "0",
+        "sha256": "66c8d00bb10710f78a8333ac07a53ec1ca11e7d4f81a64c51dd4b1cdf086b7ac"
+      },
+      {
+        "target": "PKM2",
+        "index": "12",
+        "AID": "1631",
+        "site_name": "PKM2",
+        "member": "PKM2/actives.smi",
+        "group": "actives",
+        "publisher_rows": "546",
+        "rows": "546",
+        "empty": "0",
+        "sha256": "fe2ce4df949e2d5e5bb8897cbe7da10e9b11a824892939dded592e7ecf283187"
+      },
+      {
+        "target": "PKM2",
+        "index": "12",
+        "AID": "1631",
+        "site_name": "PKM2",
+        "member": "PKM2/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "244679",
+        "rows": "245523",
+        "empty": "0",
+        "sha256": "151c28a97351db8c7ecff0516b39b946ab7e7fc67e18edaae47ed58fa8287f71"
+      },
+      {
+        "target": "PPARG",
+        "index": "13",
+        "AID": "743094",
+        "site_name": "PPARG",
+        "member": "PPARG/actives.smi",
+        "group": "actives",
+        "publisher_rows": "24",
+        "rows": "27",
+        "empty": "0",
+        "sha256": "c45fcbdc85943ef9667663a4e85361d98baa939908aa7470e70f7436fa65dec7"
+      },
+      {
+        "target": "PPARG",
+        "index": "13",
+        "AID": "743094",
+        "site_name": "PPARG",
+        "member": "PPARG/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "4071",
+        "rows": "5211",
+        "empty": "0",
+        "sha256": "fa6ae07363f54d7b06c87983c11ba808cd10999a0c6f1f98a56d86680a208060"
+      },
+      {
+        "target": "TP53",
+        "index": "14",
+        "AID": "651631",
+        "site_name": "TP53",
+        "member": "TP53/actives.smi",
+        "group": "actives",
+        "publisher_rows": "64",
+        "rows": "79",
+        "empty": "0",
+        "sha256": "25e29deb7cf201ed233fb0821c3e2048c05dbbbfd08d8afa9e2cce5d9d87159f"
+      },
+      {
+        "target": "TP53",
+        "index": "14",
+        "AID": "651631",
+        "site_name": "TP53",
+        "member": "TP53/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "3345",
+        "rows": "4168",
+        "empty": "0",
+        "sha256": "3312c9c4b8b6e78eb242e825e359209b14161d1153855e1663e8ec4659a86213"
+      },
+      {
+        "target": "VDR",
+        "index": "15",
+        "AID": "504847",
+        "site_name": "VDR",
+        "member": "VDR/actives.smi",
+        "group": "actives",
+        "publisher_rows": "655",
+        "rows": "884",
+        "empty": "0",
+        "sha256": "fac295fbb887625b1c9168337588fda4c0860bb74875841943574457dc259775"
+      },
+      {
+        "target": "VDR",
+        "index": "15",
+        "AID": "504847",
+        "site_name": "VDR",
+        "member": "VDR/inactives.smi",
+        "group": "inactives",
+        "publisher_rows": "262648",
+        "rows": "355388",
+        "empty": "0",
+        "sha256": "0bf6f2606626063505fff2f8be61b320d3a4635b731f7da80820b1f4a1221e60"
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows x64",
+    "experiments_2_3_4": {
+      "engine": "0.1.3",
+      "freeze": "freeze.json",
+      "workflow": "Recommended.json"
+    },
+    "experiment_5": {
+      "records": "Benchmark_Workflows.zip",
+      "engine_by_input_size": {
+        "1000": "0.1.1",
+        "10000": "0.1.1",
+        "100000": "0.1.1",
+        "1000000": "0.1.4"
+      },
+      "source_commits": {
+        "0.1.1": "90f1e86a4949a6a32d6ec40054735f8fbc003397",
+        "0.1.4": "6f1ad9c2a9f9a8628b789f55d8ffcd7761d1740f"
+      },
+      "sources": {
+        "0.1.1": "Benchmark_Engines.zip!/0.1.1/",
+        "0.1.4": "Benchmark_Engines.zip!/0.1.4/"
+      }
+    }
+  },
+  "PubChem": {
+    "sampling": "CPython 3.12.10 random.Random(500013).sample(range(1, 125089895), 1005000) in draw order. Skip incomplete records and repeated CIDs or SMILES. Take the first N accepted records.",
+    "snapshot": "2026-12-11",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Extras/CID-SMILES.gz",
+    "sha256": "d177925358d3f87346192e794bbf0e2deefc2e7ed1a70bbe4a70d4c51393a258",
+    "samples": [
+      {
+        "file": "PubChem_1000.csv",
+        "records": "1000",
+        "bytes": "74134",
+        "sha256": "0304e362ea1c2febf18396a7f9683c7c4fd36326637a1d0717df42a6ca4806d4",
+        "cid_column": "compound_id",
+        "structure_column": "smiles",
+        "first_rank": "1",
+        "last_rank": "1000"
+      },
+      {
+        "file": "PubChem_10000.csv",
+        "records": "10000",
+        "bytes": "710134",
+        "sha256": "1e88e54024890f7eca96edf682f27a7cf8e1af11b5919b07a4cf200862144c81",
+        "cid_column": "compound_id",
+        "structure_column": "smiles",
+        "first_rank": "1",
+        "last_rank": "10000"
+      },
+      {
+        "file": "PubChem_100000.csv",
+        "records": "100000",
+        "bytes": "7119432",
+        "sha256": "df922b7dd58b0410c385e7d42e2a67e1210ed17e6415c192ad6846dbd455101b",
+        "cid_column": "compound_id",
+        "structure_column": "smiles",
+        "first_rank": "1",
+        "last_rank": "100000"
+      },
+      {
+        "file": "PubChem_1000000.csv",
+        "records": "1000000",
+        "bytes": "71114482",
+        "sha256": "586059bb31b9c5c407453f1764547b6d02538a02bd0cb6c5f061c4a1be8348c1",
+        "cid_column": "compound_id",
+        "structure_column": "smiles",
+        "first_rank": "1",
+        "last_rank": "1000000"
+      }
+    ]
+  }
+}
